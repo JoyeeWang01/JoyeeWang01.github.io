@@ -14,7 +14,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
       photo.style.width = "";
       return;
     }
-    const h = text.offsetHeight * 0.945;
+    const h = Math.min(text.offsetHeight * 0.75, 320);
     photo.style.height = h + "px";
     photo.style.width = (h * 4) / 5 + "px";
   }
