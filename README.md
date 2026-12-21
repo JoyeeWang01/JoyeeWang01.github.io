@@ -51,10 +51,6 @@ If you buy a domain (e.g. `joyeewang.com`):
 ## Files
 
 - `index.html` — content
-- `styles.css` — design (colours, type, layout, the drafting-sheet frame around the portrait)
-- `script.js` — footer year, typesets the research equations with KaTeX, opens links to other sites in a new tab
-- `favicon.svg` — tab icon
-- `images/portrait.jpg` — hero portrait (4:5)
-- `images/snow.jpg`, `images/sample-reuse.png` — paper figures in the Research section
-- `images/singapore.jpg`, `images/luau.jpg` — "Off the clock" photos
-- `images/og.jpg` — 1200×630 preview card shown when the link is shared on X, LinkedIn or iMessage
+- `styles.css` — design system
+- `script.js` — scroll reveals & nav tracking
+- `images/` — drop your photos here (`portrait.jpg`, `singapore.jpg`, `luau.jpg`, `volcano.jpg`, `tree.jpg`)
