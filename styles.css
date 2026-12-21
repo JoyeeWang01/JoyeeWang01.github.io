@@ -301,7 +301,8 @@ body::before {
   border-radius: 2px;
 }
 @media (max-width: 880px) {
-  .hero-photo { width: 100%; margin: 0; }
+  .hero-grid { gap: 24px; }
+  .hero-photo { order: -1; width: min(180px, 48%); margin: 0; }
 }
 .hp-img {
   position: absolute;
