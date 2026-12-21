@@ -6,4 +6,16 @@
     a.target = "_blank";
     a.rel = "noopener";
   }
+
+  // Typeset the equations in the research asides.
+  if (window.katex) {
+    for (const el of document.querySelectorAll(".formula")) {
+      try {
+        katex.render(el.textContent.trim(), el, {
+          throwOnError: false,
+          displayMode: el.dataset.display === "true",
+        });
+      } catch (e) {}
+    }
+  }
 }
